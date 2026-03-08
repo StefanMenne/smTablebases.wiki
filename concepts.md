@@ -117,9 +117,6 @@ The following table shows tests run on an **Ubuntu, Fujitsu FUTRO S740, 16 GB RA
 
 
 
-# Compression Results
-The following table shows tests run on an **Ubuntu, Fujitsu FUTRO S740, 16 GB RAM, SSD**, calculating a subset of 28 5-men tablebases (KBBBK–KPPKP). Times include calculation, decompression of sub-tablebases (Deflate), and compression. Results for LZMA and Zstd are included for reference, though both have been removed from smTablebase due to marginal benefit versus unnecessary external dependencies.
-
 | Algorithm | Disabled (Size / Time) | ZeroOut (Size / Time) | Remove (Size / Time) | Comment |
 |---|---|---|---|---|
 | LC Level 0 | | 913 / 7:56:40 | | |
